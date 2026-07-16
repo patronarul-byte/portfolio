@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arul Patron — Backend Developer & API Architect</title>
+<meta name="description" content="Arul Patron — Backend Developer specializing in Node.js, scalable APIs, real-time systems and production-grade infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-mark">Initializing</div>
+  <div class="loader-name">ARUL PATRON</div>
+  <div class="loader-bar"><i id="loadFill"></i></div>
+  <div class="loader-pct" id="loadPct">0%</div>
+</div>
+
+<!-- AMBIENT -->
+<canvas id="particles"></canvas>
+<div id="cursor-glow"></div>
+<div class="grain"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo"><span class="dot"></span>arul.patron</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#architecture">Systems</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="hero-badge rv"><span class="dot"></span>Available for opportunities</div>
+      <h1 class="hero-name rv rv-d1">ARUL<br><span class="grad">PATRON A</span></h1>
+      <div class="hero-roles rv rv-d2"><span id="typed"></span></div>
+      <p class="hero-text rv rv-d2">I design <em>scalable backend systems</em>, <em>secure APIs</em>, and <em>production-grade applications</em> — engineered with Node.js, hardened with JWT &amp; RBAC, and shipped in Docker.</p>
+      <div class="hero-actions rv rv-d3">
+        <a href="#projects" class="btn btn-primary magnetic">View Projects
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <a href="Arul_Patron_Resume.pdf" download="Arul_Patron_Resume.pdf" class="btn btn-ghost magnetic">Download Resume
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0 0l-4-4m4 4l4-4"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-text magnetic">Contact Me →</a>
+      </div>
+      <div class="hero-meta rv rv-d4">
+        <div><strong data-count="7" data-suffix="+">0+</strong><span>Months Exp</span></div>
+        <div><strong data-count="4" data-suffix="+">0+</strong><span>Major Projects</span></div>
+        <div><strong data-count="10" data-suffix="+">0+</strong><span>Technologies</span></div>
+        <div><strong data-count="100" data-suffix="%">0%</strong><span>Passion</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual rv rv-d2">
+      <div class="portrait-wrap" id="portraitWrap">
+        <div class="portrait-glow"></div>
+        <div class="portrait"><img src="portrait.png" alt="Arul Patron — Backend Developer" fetchpriority="high"></div>
+        <div class="tech-float tf-1"><i></i>Node.js</div>
+        <div class="tech-float tf-2"><i></i>Express.js</div>
+        <div class="tech-float tf-3"><i></i>MySQL</div>
+        <div class="tech-float tf-4"><i></i>Docker</div>
+        <div class="tech-float tf-5"><i></i>Socket.IO</div>
+        <div class="tech-float tf-6"><i></i>JWT</div>
+        <div class="tech-float tf-7"><i></i>Redis</div>
+        <div class="tech-float tf-8"><i></i>AWS</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll<div class="line"></div></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Node.js</span><span>Express.js</span><span>TypeScript</span><span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>Prisma</span><span>Sequelize</span><span>Socket.IO</span><span>Docker</span><span>Nginx</span><span>AWS S3</span><span>JWT · RS256</span><span>Microservices</span><span>CI / CD</span><span>Swagger</span>
+  </div>
+</div>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="wrap">
+    <div class="kicker rv">01 — About</div>
+    <h2 class="h2 rv rv-d1">Engineering the systems<br><span class="dim">behind the product.</span></h2>
+    <div class="about-grid">
+      <div class="glass about-main rv">
+        <p class="lede">Backend developer with 7+ months of professional experience designing, building, and deploying scalable RESTful APIs and real-time systems.</p>
+        <p>Proficient in <strong>Node.js, Express.js, MySQL, Redis, Prisma, Socket.IO and TypeScript</strong>, with hands-on expertise in JWT authentication architecture (RS256 token rotation), role-based access control, database schema design, and containerized deployment with Docker.</p>
+        <p>I've independently designed and shipped <strong>production-grade full-stack applications</strong> — an enterprise e-commerce platform, a real-time chat backend, and a user authentication service — writing clean, well-tested, maintainable code that follows REST best practices and sound engineering principles.</p>
+        <p>Based in <strong>Chennai, India</strong> · B.E. Computer Science &amp; Engineering, Anna University.</p>
+      </div>
+      <div class="about-side">
+        <div class="stats">
+          <div class="glass stat rv rv-d1"><b data-count="7" data-suffix="+">0+</b><span>Months professional experience</span></div>
+          <div class="glass stat rv rv-d2"><b data-count="4" data-suffix="+">0+</b><span>Major projects shipped</span></div>
+          <div class="glass stat rv rv-d3"><b data-count="10" data-suffix="+">0+</b><span>Technologies in production</span></div>
+          <div class="glass stat rv rv-d4"><b data-count="100" data-suffix="%">0%</b><span>Passion for engineering</span></div>
+        </div>
+        <div class="glass about-focus rv rv-d2">
+          <h4>Core Focus</h4>
+          <ul>
+            <li>Scalable REST API architecture</li>
+            <li>Auth systems — JWT, RBAC, OAuth</li>
+            <li>Real-time systems with Socket.IO</li>
+            <li>Database design &amp; query optimization</li>
+            <li>Dockerized production deployment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ SKILLS ═══════════════ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker rv">02 — Skills</div>
+    <h2 class="h2 rv rv-d1">A full production<br><span class="dim">toolchain.</span></h2>
+    <p class="sub rv rv-d2">From API design to deployment — the stack I use to take systems from whiteboard to production.</p>
+    <div class="skills-grid">
+      <div class="glass skill-card rv rv-d1">
+        <div class="skill-icon">⚙️</div>
+        <h3>Backend</h3><span class="count">CORE_STACK</span>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">JWT Auth</span><span class="chip">Socket.IO</span><span class="chip">Microservices</span><span class="chip">MVC Architecture</span></div>
+      </div>
+      <div class="glass skill-card rv rv-d2">
+        <div class="skill-icon">🗄️</div>
+        <h3>Database</h3><span class="count">DATA_LAYER</span>
+        <div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Sequelize</span><span class="chip">Prisma ORM</span><span class="chip">Schema Design</span></div>
+      </div>
+      <div class="glass skill-card rv rv-d3">
+        <div class="skill-icon">🖥️</div>
+        <h3>Frontend</h3><span class="count">INTERFACE</span>
+        <div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Redux</span><span class="chip">React Native</span></div>
+      </div>
+      <div class="glass skill-card rv rv-d4">
+        <div class="skill-icon">🚀</div>
+        <h3>DevOps</h3><span class="count">SHIP_IT</span>
+        <div class="chips"><span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">Nginx</span><span class="chip">CI/CD</span><span class="chip">Swagger</span><span class="chip">AWS S3</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ EXPERIENCE ═══════════════ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="kicker rv">03 — Experience</div>
+    <h2 class="h2 rv rv-d1">Where I've<br><span class="dim">shipped code.</span></h2>
+    <div class="timeline">
+      <div class="t-item rv">
+        <div class="t-dot"></div>
+        <span class="t-date">Jul 2024 — Feb 2025</span>
+        <h3>Junior Backend Developer</h3>
+        <div class="org"><b>Efficient Works</b> · Chennai, India</div>
+        <div class="glass t-card">
+          <ul>
+            <li><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Developed <strong>scalable REST APIs</strong> with Node.js, Express.js and MySQL, powering features consumed by production applications and improving system reliability.</span></li>
+            <li><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Implemented <strong>JWT authentication</strong> with access/refresh token rotation and role-based access control (RBAC) to protect sensitive endpoints.</span></li>
+            <li><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Designed <strong>normalized database schemas</strong> and optimized SQL queries for performance across production workloads.</span></li>
+            <li><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Collaborated in <strong>agile teams</strong> — code reviews, debugging, and sprint planning for on-time delivery of backend features.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="t-item rv">
+        <div class="t-dot" style="border-color:var(--emerald);box-shadow:0 0 0 5px rgba(52,211,153,.12),0 0 18px rgba(52,211,153,.5)"></div>
+        <span class="t-date" style="color:var(--emerald);background:rgba(52,211,153,.08);border-color:rgba(52,211,153,.2)">Sep 2020 — Jun 2024</span>
+        <h3>B.E. Computer Science &amp; Engineering</h3>
+        <div class="org"><b>Anna University</b> · Annai Velankanni's College of Engineering, Chennai · CGPA 7.8</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker rv">04 — Projects</div>
+    <h2 class="h2 rv rv-d1">Built for<br><span class="dim">production.</span></h2>
+    <p class="sub rv rv-d2">Systems designed end-to-end — architecture, auth, data layer, tests, and deployment.</p>
+    <div class="bento">
+
+      <article class="glass proj p-1 rv">
+        <div class="proj-top">
+          <span class="proj-num">PRJ_01</span>
+          <div class="proj-links">
+            <a href="https://github.com/patronarul-byte/e-commerce-app/tree/master" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub repository"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+            <a href="https://github.com/patronarul-byte/e-commerce-app/tree/master" target="_blank" rel="noopener" aria-label="Live preview" title="Live preview"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Enterprise E-Commerce Platform</span>
+          <h3>ShopHub</h3>
+          <p>Modular, enterprise-style REST API with layered controller-service-repository pattern. Atomic, transaction-safe checkout with database row locking to prevent overselling.</p>
+          <div class="proj-feats"><span class="feat">JWT Authentication</span><span class="feat">RBAC</span><span class="feat">Docker Deployment</span><span class="feat">Payment System</span><span class="feat">Admin Dashboard</span></div>
+          <div class="proj-stack"><span>Node.js</span><span>Express</span><span>Sequelize</span><span>MySQL</span><span>React</span><span>Redux</span><span>Docker</span></div>
+        </div>
+      </article>
+
+      <article class="glass proj p-2 rv rv-d1">
+        <div class="proj-top">
+          <span class="proj-num">PRJ_02</span>
+          <div class="proj-links">
+            <a href="https://github.com/patronarul-byte/Chat-app" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub repository"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" style="color:var(--cyan)">Real-Time Systems</span>
+          <h3>RealTime Chat</h3>
+          <p>Production-grade messaging backend with JWT Socket.IO handshake auth.</p>
+          <div class="proj-feats"><span class="feat">Socket.IO</span><span class="feat">Group Chat</span><span class="feat">Live Notifications</span><span class="feat">Presence Tracking</span><span class="feat">Read Receipts</span></div>
+          <div class="proj-stack"><span>Node.js</span><span>Socket.IO</span><span>MySQL</span><span>Docker</span><span>Nginx</span></div>
+        </div>
+      </article>
+
+      <article class="glass proj p-3 rv">
+        <div class="proj-top">
+          <span class="proj-num">PRJ_03</span>
+          <div class="proj-links">
+            <a href="https://github.com/patronarul-byte/User" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub repository"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" style="color:var(--emerald)">Identity &amp; Access</span>
+          <h3>UserAuth API</h3>
+          <p>Authentication &amp; user management service — bcrypt hashing, JWT sessions, layered MVC.</p>
+          <div class="proj-feats"><span class="feat">Authentication Service</span><span class="feat">User Management</span><span class="feat">Secure CRUD APIs</span></div>
+          <div class="proj-stack"><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span><span>bcrypt</span></div>
+        </div>
+      </article>
+
+      <article class="glass proj p-4 rv rv-d1">
+        <div class="proj-top">
+          <span class="proj-num">PRJ_04</span>
+          <div class="proj-links">
+            <a href="https://github.com/patronarul-byte" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub repository"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+            <a href="https://github.com/patronarul-byte" target="_blank" rel="noopener" aria-label="Live preview" title="Live preview"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" style="color:#a78bfa">Education Platform</span>
+          <h3>Lesson One</h3>
+          <p>Full-stack school management system supporting student, staff, and academic record management — built as a foundational production project.</p>
+          <div class="proj-feats"><span class="feat">Student Management</span><span class="feat">Staff Records</span><span class="feat">Academic Tracking</span></div>
+          <div class="proj-stack"><span>Next.js</span><span>MySQL</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ ARCHITECTURE ═══════════════ -->
+<section id="architecture">
+  <div class="wrap">
+    <div class="kicker rv">05 — Systems</div>
+    <h2 class="h2 rv rv-d1">How I architect<br><span class="dim">a request.</span></h2>
+    <p class="sub rv rv-d2">The pattern behind every system I build — layered, secured, observable.</p>
+
+    <div class="arch rv">
+      <div class="glass arch-node"><h4><span class="ic">🖥️</span>Frontend</h4><p>React · Next.js · Redux</p></div>
+      <div class="arch-pipe"></div>
+      <div class="glass arch-node hub"><h4><span class="ic">🛡️</span>API Gateway</h4><p>Nginx · rate limiting · CORS · Helmet</p></div>
+      <div class="arch-pipe" style="--pd:.3s"></div>
+      <div class="glass arch-node"><h4><span class="ic">🔐</span>Authentication Service</h4><p>JWT RS256 · refresh rotation · RBAC</p></div>
+      <div class="arch-fan"><svg viewBox="0 0 640 44" preserveAspectRatio="none"><path d="M320 0 V14 Q320 22 310 22 H120 Q106 22 106 32 V44"/><path d="M320 0 V44"/><path d="M320 0 V14 Q320 22 330 22 H520 Q534 22 534 32 V44"/></svg></div>
+      <div class="arch-micro">
+        <div class="glass arch-node"><h4>🛒 Orders</h4><p>transactional</p></div>
+        <div class="glass arch-node"><h4>💬 Realtime</h4><p>Socket.IO</p></div>
+        <div class="glass arch-node"><h4>👤 Users</h4><p>CRUD · profiles</p></div>
+      </div>
+      <div class="arch-pipe" style="--pd:.6s"></div>
+      <div class="glass arch-node"><h4><span class="ic">🗄️</span>Database Layer</h4><p>MySQL · PostgreSQL · Redis cache · Prisma / Sequelize</p></div>
+    </div>
+
+    <div class="arch-note rv rv-d2">
+      <span><i style="--c:#3b82f6"></i>Request path</span>
+      <span><i style="--c:#22d3ee"></i>Live data flow</span>
+      <span><i style="--c:#34d399"></i>Every layer tested — Jest · Supertest · Swagger</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="kicker rv">06 — Contact</div>
+    <h2 class="h2 rv rv-d1">Let's build something<br><span class="dim">that scales.</span></h2>
+    <p class="sub rv rv-d2">Open to backend roles, freelance API work, and ambitious products.</p>
+
+    <div class="contact-grid">
+      <div class="glass contact-info rv">
+        <div class="contact-list">
+          <a class="contact-item" href="mailto:arulpatron@gmail.com">
+            <div class="ci-ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+            <div><b>Email</b><span>arulpatron@gmail.com</span></div>
+          </a>
+          <a class="contact-item" href="https://linkedin.com/in/arul-patron-a-" target="_blank" rel="noopener">
+            <div class="ci-ic"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.97 0-1.75-.79-1.75-1.76s.78-1.76 1.75-1.76 1.75.79 1.75 1.76-.78 1.76-1.75 1.76zm13.5 12.27h-3v-5.6c0-3.37-4-3.11-4 0v5.6h-3v-11h3v1.77c1.4-2.59 7-2.78 7 2.48v6.75z"/></svg></div>
+            <div><b>LinkedIn</b><span>in/arul-patron-a-</span></div>
+          </a>
+          <a class="contact-item" href="https://github.com/patronarul-byte" target="_blank" rel="noopener">
+            <div class="ci-ic"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></div>
+            <div><b>GitHub</b><span>patronarul-byte</span></div>
+          </a>
+          <div class="contact-item">
+            <div class="ci-ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.66 16.66L12 22.31l-5.66-5.65a8 8 0 1111.32 0z"/><circle cx="12" cy="11" r="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><b>Location</b><span>Chennai, India · IST</span></div>
+          </div>
+        </div>
+        <div class="avail"><i></i>Currently available — response within 24 hours</div>
+      </div>
+
+      <form class="glass contact-form rv rv-d1" id="contactForm">
+        <h3>Send a message</h3>
+        <div class="f-row">
+          <div class="f-group"><label for="cf-name">Name</label><input id="cf-name" type="text" placeholder="Your name" required></div>
+          <div class="f-group"><label for="cf-email">Email</label><input id="cf-email" type="email" placeholder="you@company.com" required></div>
+        </div>
+        <div class="f-group"><label for="cf-subj">Subject</label><input id="cf-subj" type="text" placeholder="Backend role / project inquiry"></div>
+        <div class="f-group"><label for="cf-msg">Message</label><textarea id="cf-msg" rows="5" placeholder="Tell me about the system you want to build…" required></textarea></div>
+        <button type="submit" class="btn btn-primary form-btn magnetic">Send Message
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+        </button>
+        <div class="form-note">Opens your mail client — no data leaves this page.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 <b>Arul Patron A</b> · Backend Developer — Chennai, India</p>
+  <div class="foot-links">
+    <a href="mailto:arulpatron@gmail.com">Email</a>
+    <a href="https://linkedin.com/in/arul-patron-a-" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/patronarul-byte" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <button class="to-top" id="toTop" aria-label="Back to top"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg></button>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
